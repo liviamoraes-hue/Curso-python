@@ -1,1 +1,3 @@
-git config --global user.name "Livia Menezes"
+with open("notas.txt", "a") as arquivo:
+    arquivo.write("3.Viajar pelo mundo\n")
+    
